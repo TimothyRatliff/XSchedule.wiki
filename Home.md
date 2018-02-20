@@ -11,9 +11,9 @@ Team Members:
  * Timothy Ratliff
 
 
-Language: C# 
-Visual Studio: https://www.visualstudio.com/vs/community/
-GitHub: https://github.com/TimothyRatliff/CSC4330
+Language: C# <br>
+Visual Studio: https://www.visualstudio.com/vs/community/ <br>
+GitHub: https://github.com/TimothyRatliff/CSC4330 <br>
 
 Documents:
  * Sonia - Activity Diagrams(Objects and their fields)
