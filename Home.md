@@ -13,7 +13,7 @@ Team Members:
 
 Language: C# <br>
 Visual Studio: https://www.visualstudio.com/vs/community/ <br>
-GitHub: https://github.com/TimothyRatliff/CSC4330 <br>
+GitHub: https://github.com/TimothyRatliff/XSchedule <br>
 
 Documents:
  * Sonia - Activity Diagrams(Objects and their fields)
