@@ -4,11 +4,11 @@ CSC 4330 Project
 Spring 2018
 
 Team Members:
- * Sonia Azad (Team Leader)
- * Dylan Russell
- * Joseph Nguyen
- * Mark Prutz
- * Timothy Ratliff
+ * Sonia Azad (Team Leader): sazad
+ * Dylan Russell: druss15
+ * Joseph Nguyen: jnguyen037
+ * Mark Prutz: Markp97
+ * Timothy Ratliff: TimothyRatliff
 
 
 Language: C# <br>
