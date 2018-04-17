@@ -1,2 +1,2 @@
-# **Project Summary**  
+# **A Brief Overview**  
 The following document is intended for technicians and managers to grasp a full understanding of the XSchedule application and the functions available. XSchedule is a web based application running on Amazon Web Services Elastic Beanstalk. This application will allow MODEL Computing Service customers to submit work orders online. Technicians will then easily accept these work orders and arrive on site to complete requests. With the increasing number of internet users, XSchedule will allow MODEL Computing Services to cater to a more customers. This document will inform readers of the technical specifications, features, website functionality, and other traits that XSchedule has to offer.  
